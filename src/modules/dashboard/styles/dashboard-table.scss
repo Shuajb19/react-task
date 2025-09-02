@@ -1,0 +1,17 @@
+.dashboard-table {
+
+}
+
+.p-datatable .p-datatable-thead > tr > th {
+  font-size: 16px;
+  font-weight: 600;
+  color: #323338;
+}
+
+.p-datatable .p-datatable-tbody > tr {
+  height: 40px;
+
+  &:hover {
+    background-color: #E0E5EE;
+  }
+}

@@ -1,0 +1,28 @@
+.search-input {
+  width: 350px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 32px;
+  background-color: #F5F5F7;
+  padding: 8px 10px;
+  border-radius: 5px;
+
+  &__icon {
+    color: #323338;
+  }
+
+  &__input {
+    width: 100%;
+    border: none;
+    box-shadow: none;
+    font-size: 14px;
+    color: var(--primary-text-color);
+    padding: 8px 10px;
+    background-color: transparent;
+
+    &::placeholder {
+      color: #ACACAC;
+    }
+  }
+}
