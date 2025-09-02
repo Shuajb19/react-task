@@ -1,0 +1,14 @@
+.status-badge {
+  width: 130px;
+  height: 26px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+
+  &__text {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 400;
+  }
+}

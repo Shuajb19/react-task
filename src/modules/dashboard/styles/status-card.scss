@@ -22,4 +22,9 @@
       font-weight: 600;
     }
   }
+
+  &:hover {
+    box-shadow: 0px 0px 3px 1px #EE8A35;
+    cursor: pointer;
+  }
 }

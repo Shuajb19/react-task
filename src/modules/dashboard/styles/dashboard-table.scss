@@ -6,7 +6,16 @@
   font-size: 16px;
   font-weight: 600;
   color: #323338;
+  background-color: transparent;
+  padding-bottom: 14px;
 }
+
+//.p-datatable .p-column-header-content {
+//  &:not(:last-child):after {
+//    content: '|';
+//    color: gray;
+//  }
+//}
 
 .p-datatable .p-datatable-tbody > tr {
   height: 40px;
